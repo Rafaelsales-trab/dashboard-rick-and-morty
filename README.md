@@ -32,7 +32,7 @@ Windows 10/11, macOS e Linux.
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/victordn620/dashboard-rick-and-morty
+   git clone [https://github.com/Rafaelsales-trab/dashboardRickAndMorty]
    ```
 2. Entre na pasta do projeto:
    ```bash
